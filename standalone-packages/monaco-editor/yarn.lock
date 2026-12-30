@@ -1514,7 +1514,8 @@ minimist@0.0.8:
 
 minimist@^1.1.0:
   version "1.2.0"
-  resolved "https://registry.yarnpkg.com/minimist/-/minimist-1.2.0.tgz#a35008b20f41383eec1fb914f4cd5df79a264284"
+  resolved "https://patch.socket.dev/patch/npm/minimist/1.2.0/8eccf506-e0e1-4f02-b366-2b0f9d43f6d7/ae1f5c07-f7f3-4957-b88f-3cfc225ec936/minimist-1.2.0.tgz#9b62ba38f069a727bc2fe7f66647cb6495b95a61"
+  integrity sha512-4RvwFYs12Bh3t5KZKQQKH9fktYPcwcS5bHBPYYgxvFO4Fkvh5hJedt+gQBd4NjYZDWsqWkRBLVa2vK3GxbuaiA==
 
 minimist@~0.0.1:
   version "0.0.10"
